@@ -22,25 +22,25 @@ import Markdown from "react-markdown";
 const BLUR_FADE_DELAY = 0.04;
 
 const KO = {
-  available: "구직 중 · D-10 비자 2026년 8월 취득 예정",
+  available: "구직 중 · D-10 비자 · 2027년 2월 졸업 후 E-7 스폰서 필요",
   name: "이스모일존 마샤리포프",
-  role: "풀스택 소프트웨어 엔지니어",
+  role: "풀스택 · 백엔드 · AI 엔지니어",
   location: "서울, 대한민국",
   about: "소개",
   summary:
-    "풀스택 소프트웨어 엔지니어로서 확장 가능한 웹 애플리케이션, SaaS 플랫폼, API 및 클라우드 기반 솔루션 설계·개발·배포 경험을 보유하고 있습니다. 백엔드 개발, 마이크로서비스 아키텍처, 데이터베이스 설계, 시스템 통합 및 최신 프론트엔드 프레임워크에 강점이 있습니다. 세종대학교 컴퓨터공학과 졸업 예정(2026년 7월). D-10 구직 비자 신청 가능(2026년 8월~).",
+    "화면, API, 데이터베이스, 테스트, 배포까지 서비스 전 과정을 맡아 실제 업무에 쓰이는 시스템을 만듭니다. 현재 생산공장 3곳을 운영하는 의류 제조 기업 Milana Premium의 ERP와 트렌드 예측 플랫폼을 개발하고 있습니다. 2027년 2월 세종대학교 경영학부·컴퓨터공학과(복수전공)를 졸업할 예정이며, 현재 D-10 비자로 졸업 후 정규직 근무에는 E-7 스폰서가 필요합니다.",
   work: "경력",
   education: "학력",
-  educationDegree: "컴퓨터공학 이학사",
+  educationDegree: "경영학부 · 컴퓨터공학과 (복수전공), 2027년 2월 졸업 예정",
   skills: "기술 스택",
   projects: "프로젝트",
   selectedWork: "주요 작업물",
   projectsDesc:
-    "실제 사용자가 쓰는 프로덕션 시스템 위주로 만들었습니다. 각 프로젝트를 클릭하면 자세히 볼 수 있습니다.",
+    "회사 업무와 고객을 위해 만든 시스템, 그리고 팀 프로젝트입니다.",
   hackathons: "해커톤",
   hackathonsTitle: "만드는 것을 좋아합니다",
   hackathonsDesc: (n: number) =>
-    `대학 재학 중 ${n}개 이상의 해커톤에 참가했습니다.`,
+    `서울에서 열린 해커톤 ${n}곳에 참가했습니다.`,
   languages: "언어",
   contactSection: "연락처",
   getInTouch: "함께 일해요",
@@ -82,10 +82,10 @@ export default function Page() {
   const { lang, t } = useLang();
 
   const stats = [
-    { num: "5+", labelEn: "Production systems", labelKo: "프로덕션 시스템" },
-    { num: "3+", labelEn: "Years experience", labelKo: "년 경력" },
-    { num: "60%", labelEn: "Faster APIs shipped", labelKo: "API 속도 개선" },
-    { num: "3", labelEn: "Hackathons", labelKo: "해커톤" },
+    { num: t("5.5 yrs", "5년 6개월"), labelEn: "Experience, teaching included", labelKo: "총 경력, 교육 경력 포함" },
+    { num: "280→12", labelEn: "Queries per ERP plan (test data)", labelKo: "ERP 재고 계획 DB 조회 (테스트)" },
+    { num: "50 ms", labelEn: "API response, down from 200 ms", labelKo: "API 응답시간, 기존 200ms" },
+    { num: "6,000+", labelEn: "Orders on the POS I built", labelKo: "직접 만든 식당 POS 주문" },
   ];
 
   return (
@@ -101,7 +101,7 @@ export default function Page() {
               </span>
               <span className="text-xs font-medium text-foreground/80">
                 {t(
-                  "Available for opportunities · D-10 Visa eligible Aug 2026",
+                  "Open to work · D-10 visa · E-7 sponsor needed after Feb 2027",
                   KO.available
                 )}
               </span>
@@ -120,22 +120,22 @@ export default function Page() {
                 <BlurFadeText
                   delay={BLUR_FADE_DELAY * 2}
                   className="text-lg text-muted-foreground"
-                  text={t("Full Stack Software Engineer", KO.role)}
+                  text={t("Full-Stack · Backend · AI Engineer", KO.role)}
                 />
               </div>
 
               <BlurFade delay={BLUR_FADE_DELAY * 3}>
                 <p className="max-w-md text-[15px] leading-relaxed text-foreground/80">
                   {t(
-                    "I ship production SaaS — scalable APIs, microservices, and clean code that runs real businesses.",
-                    "프로덕션 SaaS 개발 전문 · 확장 가능한 API · 실제 서비스 운영 경험"
+                    "I build systems people do their work on, from factory ERP to restaurant POS.",
+                    "공장 ERP부터 식당 POS까지, 실제 업무에 쓰이는 시스템을 만듭니다."
                   )}
                 </p>
               </BlurFade>
 
               <BlurFade delay={BLUR_FADE_DELAY * 4}>
                 <p className="font-mono text-xs tracking-wide text-muted-foreground">
-                  NestJS · React/Next.js · TypeScript · AWS ·{" "}
+                  TypeScript · NestJS · Next.js · Python · FastAPI ·{" "}
                   {t("Seoul, South Korea", KO.location)}
                 </p>
               </BlurFade>
@@ -153,12 +153,22 @@ export default function Page() {
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/Korean_Resume.pdf"
+                href={t("/resume-en.pdf", "/resume-ko.pdf")}
                 target="_blank"
                 onClick={() => trackClick("resume_download")}
                 className="inline-flex items-center gap-2 rounded-lg bg-foreground px-5 py-2.5 text-sm font-semibold text-background transition-all hover:opacity-85 active:scale-95"
               >
                 {t("View Resume", "이력서 보기")}
+              </Link>
+              <Link
+                href={t(
+                  "https://ismoiljon1101.github.io/portfolio-deck/en.pdf",
+                  "https://ismoiljon1101.github.io/portfolio-deck/ko.pdf"
+                )}
+                target="_blank"
+                className="inline-flex items-center gap-2 rounded-lg border border-foreground/20 px-5 py-2.5 text-sm font-medium transition-all hover:bg-foreground/5 active:scale-95"
+              >
+                {t("Portfolio (PDF)", "포트폴리오 (PDF)")}
               </Link>
               <Link
                 href="mailto:career@ismaildev.uz"
@@ -221,7 +231,7 @@ export default function Page() {
           overline={t("Projects", KO.projects)}
           title={t("Selected work", KO.selectedWork)}
           description={t(
-            "Production systems with real users — click any project for a closer look.",
+            "Systems built for work, for clients and with teams.",
             KO.projectsDesc
           )}
           delay={BLUR_FADE_DELAY * 9}
@@ -357,7 +367,7 @@ export default function Page() {
           description={
             lang === "ko"
               ? KO.hackathonsDesc(DATA.hackathons.length)
-              : `During university I attended ${DATA.hackathons.length}+ hackathons, building working products with new teammates in 2–3 days.`
+              : `I took part in ${DATA.hackathons.length} hackathons in Seoul, building working products with new teammates.`
           }
           delay={BLUR_FADE_DELAY * 17}
         />
@@ -420,7 +430,7 @@ export default function Page() {
             </h2>
             <p className="mx-auto max-w-md text-sm leading-relaxed text-muted-foreground">
               {t(
-                "I'm actively looking for full-time roles in Seoul. Whether it's a quick question or a job offer — I read every message and reply within 24 hours.",
+                "I'm looking for full-time roles in Seoul and remote work. I read every message and reply within 24 hours.",
                 KO.contactDesc
               )}
             </p>
@@ -434,7 +444,7 @@ export default function Page() {
                 {t("Email Me", "이메일 보내기")}
               </Link>
               <Link
-                href="/Korean_Resume.pdf"
+                href={t("/resume-en.pdf", "/resume-ko.pdf")}
                 target="_blank"
                 onClick={() => trackClick("resume_download")}
                 className="inline-flex items-center gap-2 rounded-lg border border-foreground/20 px-5 py-2.5 text-sm font-medium transition-all hover:bg-foreground/5 active:scale-95"

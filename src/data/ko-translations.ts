@@ -1,56 +1,52 @@
 export const KO_WORK: Record<string, { title: string; description: string }> = {
-  "Braintrust network": {
-    title: "소프트웨어 엔지니어 (계약직)",
+  "Milana Premium": {
+    title: "풀스택 AI 엔지니어 (계약직, 원격)",
     description:
-      "TypeScript, React, NestJS, GraphQL로 프로덕션 SaaS 앱 개발 및 마이크로서비스 확장. Redis 캐싱·쿼리 최적화로 API 응답시간 200ms → 50ms 미만 단축. Docker, GitHub Actions, AWS 배포 자동화.",
+      "생산공장 3곳을 운영하는 의류 제조 기업에서 상품, 구매, 판매, 재고, 생산계획·원가, 재무 등 ERP 6개 영역을 담당합니다. 재고 예약 계획의 DB 조회를 테스트 데이터 기준 280회에서 12회로 줄였고, API와 DB 계약을 유지한 채 6개 영역을 정리해 회귀 테스트 712건으로 확인했습니다. 패션 트렌드 예측 플랫폼 MILANA Intelligence의 수집, 분석, 추천 서비스도 개발합니다.",
   },
-  "TELUS International": {
-    title: "AI 데이터 어노테이터 (Project Sonic)",
+  "Braintrust Network": {
+    title: "풀스택 엔지니어 (검증 인재 네트워크, 프리랜서)",
     description:
-      "YOLO 기반 컴퓨터 비전 ML 모델용 동영상 프레임 500+장/일 라벨링, 97% 정확도 유지하며 프로덕션 납기 준수.",
+      "운영 SaaS의 API 응답시간을 200ms에서 50ms로 75% 단축했습니다 (Redis, 쿼리 최적화). Docker, GitHub Actions, AWS로 배포를 자동화해 배포 주기를 약 60% 줄였습니다.",
+  },
+  "Devex LLC": {
+    title: "풀스택 강의 총괄",
+    description:
+      "7개월간 NestJS·Next.js 프로젝트를 5건 이상 출시하며 DB 설계, 배포, 코드 리뷰를 맡았습니다. 수강생 20명 이상을 지도했고, 3명이 3개월 안에 개발자로 취업했습니다.",
   },
   "Sejong University": {
     title: "웹 개발 조교",
     description:
-      "React, MongoDB, REST/GraphQL, Docker 등 50명 이상 학생 기술 멘토링. Docker 배포 문서 작성 (강의 자료로 채택). Angular 앱 개발 참여.",
-  },
-  "Devex.uz LLC": {
-    title: "MIT18 부트캠프 리더",
-    description:
-      "백엔드, 프론트엔드, DB, API, 배포 풀스택 커리큘럼 설계 및 강의. 다수의 프로덕션급 앱 개발 주도. 수료생 소프트웨어 엔지니어 취업 지원.",
+      "직접 쓴 Docker·API 실습 가이드가 수강생 50명 이상 과목의 정식 교재로 채택되었습니다.",
   },
   "NovaTech Solutions": {
-    title: "소프트웨어 개발자",
+    title: "소프트웨어 개발자 (원격)",
     description:
-      "C#, ASP.NET Core, Entity Framework, SQL Server로 비즈니스 앱 개발. Express.js, PostgreSQL 기반 SaaS 플랫폼 구축. 쿼리 최적화로 페이지 로드 ~25% 개선.",
+      "Express.js, PostgreSQL, MySQL로 SaaS와 고객사 웹 서비스를 개발했습니다. 페이지 로딩 시간을 25% 단축했습니다.",
   },
 };
 
 export const KO_PROJECTS: Record<string, string> = {
-  MediTech:
-    "NestJS(GraphQL+REST), Next.js, MongoDB 기반 의료 플랫폼. Redis 캐싱으로 DB 쿼리 60% 절감. WebSocket 실시간 채팅, JWT 인증, Docker+Nginx+PM2 배포.",
-  PizzaHouse:
-    "Express.js REST API + React 프론트엔드 풀스택 앱. SSR 관리자 대시보드, 세션 인증 26개 API, 포인트 리워드, 3단계 장바구니.",
-  TableTap:
-    "실제 레스토랑 운영 지원 QR 주문·POS 플랫폼. 오프라인 기능, 영수증 프린터 연동. NestJS, WebSocket, JWT+Google OAuth, PM2+Nginx 배포.",
-  MemoAI:
-    "AI 메모 SaaS 랜딩 페이지. Next.js, VPS Nginx 역방향 프록시 배포, 반응형 디자인.",
-  "Pi System Monitor":
-    "Raspberry Pi 경량 모니터링 앱. CPU/디스크/RAM 5초 주기 감지, Telegram 봇 알림, /status·/reboot·/shutdown 명령 지원.",
+  "Milana ERP":
+    "의류 공장 3곳의 업무 시스템입니다. 여러 명이 동시에 써도 재고가 틀리지 않도록 예약을 트랜잭션으로 처리하고, 같은 입고는 한 번만 반영합니다. 재고 계획의 DB 조회는 테스트 데이터 기준 최대 280회에서 12회로 줄었습니다.",
+  "MILANA Intelligence":
+    "시장의 유행 신호를 모아 근거와 함께 만들 상품을 추천합니다. 모든 결정은 담당자가 승인해야 다음 단계로 넘어갑니다. 사내 파일럿이며, 수집, 분석, 추천 서비스를 개발합니다.",
+  "PosBoss":
+    "식당 주문·계산 시스템입니다. 첫 버전은 우즈베키스탄 식당에서 6,000건 이상의 주문을 처리했습니다. 이후 인터넷 없이도 주문을 받도록 다시 만들고, 규격이 공개되지 않은 국내 카드 단말기를 연동했습니다.",
   "PasarHalal Korea":
-    "한국 할랄 시장 멀티벤더 이커머스 플랫폼. NestJS+Next.js, PWA, Cloudflare+PM2 클라우드 배포.",
-  "Smart IoT Monitoring Platform":
-    "IoT 모니터링 솔루션 아키텍처 및 백엔드 개발. 실시간 데이터 파이프라인, WebSocket, AI 기능, 하드웨어-클라우드 연동.",
-  "AI Clinical Decision Support":
-    "RAG(BM25) 기반 다국어 임상 의사결정 지원 웹앱. FastAPI, PostgreSQL, Next.js 백엔드 및 검색 서비스 설계.",
+    "여러 매장이 함께 입점하는 할랄 식료품 온라인 장터입니다. 고객은 한 곳에서 결제하고, 매장은 상품과 가격을 각자 관리합니다. 첫 유료 고객사에 납품했습니다.",
+  "MedAccess AI":
+    "출처와 함께 답하는 의료진 보조 도구입니다. 영상 모델은 별도 이미지 1,511장에서 첫 번째 예측 정확도 74.2%, 상위 3개 안 96.6%를 기록했습니다. 5인 팀을 이끌었습니다.",
+  "Fishlinic":
+    "4인 팀을 이끌어 만든 스마트 어항입니다. AI 에이전트가 센서 값을 보고 조치를 제안하며, 실행 전에 사용자에게 확인합니다.",
 };
 
 export const KO_LANGUAGES: Record<string, string> = {
-  English: "C1 — 비즈니스 프로페셔널",
-  Korean: "TOPIK 3 — 중급",
-  Uzbek: "모국어",
-  Turkish: "이중 언어",
-  Russian: "중급",
+  "English": "C1",
+  "Korean": "일상 회화 (KIIP 3단계)",
+  "Russian": "중급",
+  "Turkish": "이중언어",
+  "Uzbek": "모국어",
 };
 
 const MONTH_MAP: Record<string, string> = {
