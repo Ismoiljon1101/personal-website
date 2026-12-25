@@ -71,7 +71,7 @@ export const DATA = {
       start: "Sep 2026",
       end: null,
       description:
-        "Garment manufacturer and exporter: about 1,500 employees, three factories. Uzbekistan's president visited one of them, Eco Cotton, in September 2026. I develop six areas of the in-house ERP (150+ tables, 700+ API endpoints): catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data and stopped duplicate goods receipts from changing stock twice. I also built the executive dashboard, own development of the directors' mobile app, and build the services behind a fashion trend pilot. 750+ commits merged since joining.",
+        "Garment manufacturer and exporter: about 1,500 employees, three factories. Uzbekistan's president visited one of them, Eco Cotton, in September 2026. I develop six areas of the in-house ERP: catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data and stopped duplicate goods receipts from changing stock twice. I also built the executive dashboard, own development of the directors' mobile app, and build the services behind a fashion trend pilot.",
     },
     {
       company: "Braintrust Network",
@@ -147,12 +147,12 @@ export const DATA = {
       video: "",
     },
     {
-      title: "MILANA Intelligence",
+      title: "Fashion trend platform",
       href: "",
       dates: "Dec 2026 - Present",
       active: true,
       description:
-        "An internal pilot that collects fashion trend data and suggests what to make. A person has to approve each suggestion. I build the collection, analysis, forecasting and recommendation services, plus a design studio that turns a fabric photo or sketch into garment previews.",
+        "An internal pilot that collects fashion trend data and suggests what to make. A person has to approve each suggestion. I build the collection, analysis, forecasting and recommendation services.",
       technologies: ["NestJS", "RabbitMQ", "PostgreSQL", "Angular", "Ollama"],
       links: [],
       image: "/milana.jpg",
