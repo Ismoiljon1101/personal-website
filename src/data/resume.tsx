@@ -8,9 +8,9 @@ export const DATA = {
   location: "Seoul, South Korea",
   locationLink: "https://www.google.com/maps/place/seoul",
   description:
-    "Full-stack, backend and AI engineer in Seoul. I build systems people do their work on, from factory ERP to restaurant POS.",
+    "Full-stack, backend and AI engineer in Seoul. I work on the ERP for a clothing maker, and I've built a restaurant ordering system.",
   summary:
-    "I build systems people do their work on, and I cover the whole path: interface, API, data model, tests and deployment. Right now I work on ERP and forecasting software for Milana Premium, an apparel maker with three plants. I graduate from Sejong University in February 2027 with a double major in Business Administration and Computer Engineering. I hold a D-10 visa and will need E-7 sponsorship for a full-time role in Korea after graduation.",
+    "Hi. I'm working remotely on the ERP for Milana Premium, a clothing maker in Uzbekistan. Before that I freelanced, and I taught development in Seoul. I built a restaurant ordering system and a halal grocery store site on my own. I graduate from Sejong University in February 2027 (Business Administration and Computer Engineering). I'm on a D-10 visa and will need E-7 sponsorship for a full-time job in Korea.",
   avatarUrl: "/me.png",
   skills: ["TypeScript", "NestJS", "React", "Next.js", "Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "MongoDB", "Redis", "SQLite", "RabbitMQ", "Docker", "AWS", "GitHub Actions", "Cloudflare", "Linux", "Playwright", "Vitest", "LLM integration", "Tool-calling agents", "RAG", "Model evaluation", "PyTorch", "Claude Code"],
   skillGroups: [
@@ -140,7 +140,7 @@ export const DATA = {
       dates: "Sep 2026 - Present",
       active: true,
       description:
-        "Work system for three garment plants. Stock has to stay right with many people using it at once, so reservations are transactional and a repeated goods receipt counts once. Planning now runs 12 database queries instead of up to 280 on test data.",
+        "The in-house system for purchasing, stock, production and finance at three garment plants. I look after six areas of it. Stock planning used to run up to 280 database queries on test data. It runs 12 now.",
       technologies: ["FastAPI", "SQLAlchemy", "PostgreSQL", "Next.js"],
       links: [],
       image: "/erp.jpg",
@@ -152,7 +152,7 @@ export const DATA = {
       dates: "Dec 2026 - Present",
       active: true,
       description:
-        "Collects market signals and recommends what to make, with sources attached. A person approves every decision before it moves on. Internal pilot; I build the collection, analysis and recommendation services.",
+        "An internal pilot that collects fashion trend data and suggests what to make. A person has to approve each suggestion. I build the collection, analysis and recommendation services.",
       technologies: ["NestJS", "RabbitMQ", "PostgreSQL", "Angular", "Ollama"],
       links: [],
       image: "/milana.jpg",
@@ -164,7 +164,7 @@ export const DATA = {
       dates: "Dec 2025 - Present",
       active: true,
       description:
-        "Restaurant POS. The first version took 6,000+ orders in a restaurant in Uzbekistan. I rebuilt it so orders work without internet, and connected a Korean card reader that has no public documentation.",
+        "A restaurant ordering and checkout system I built alone. The first version took 6,000+ orders in a restaurant in Uzbekistan. I rebuilt it to keep working without internet, and got the Korean card reader talking to it without any documentation.",
       technologies: ["NestJS", "Bun", "SQLite", "React"],
       links: [{ type: "Website", href: "https://bigbrothers.uz", icon: <Icons.globe className="size-3" /> }],
       image: "/posboss.jpg",
@@ -176,7 +176,7 @@ export const DATA = {
       dates: "Jan 2026 - Jul 2026",
       active: true,
       description:
-        "Halal grocery marketplace: many shops, one checkout, and each shop manages its own products and prices. Delivered to my first paying client.",
+        "One online store shared by several halal grocery shops. Each shop manages its own products and prices. It was my first paid job.",
       technologies: ["NestJS", "Next.js", "MongoDB", "PWA"],
       links: [],
       image: "/pasarhalal.jpg",
@@ -188,7 +188,7 @@ export const DATA = {
       dates: "May 2026 - Jun 2026",
       active: true,
       description:
-        "Assistant for clinicians that answers with cited sources. Its image model scored 74.2% top-1 and 96.6% top-3 on 1,511 held-out images. I led a team of five.",
+        "A clinical assistant that shows where its answers come from. On 1,511 skin images the first answer was right 74.2% of the time. I led a team of five.",
       technologies: ["Python", "FastAPI", "React", "Express", "RAG"],
       links: [{ type: "Source", href: "https://github.com/Ismoiljon1101/MedAccess-AI", icon: <Icons.github className="size-3" /> }],
       image: "/medaccess.jpg",
@@ -200,7 +200,7 @@ export const DATA = {
       dates: "Mar 2026 - Jun 2026",
       active: true,
       description:
-        "Smart aquarium built with a team of four that I led. An AI agent reads the sensors, suggests an action and asks before doing it.",
+        "A smart aquarium built by a team of four, which I led. An AI agent reads the sensors, suggests an action and asks before doing it.",
       technologies: ["NestJS", "Expo", "FastAPI", "Arduino"],
       links: [{ type: "Source", href: "https://github.com/Ismoiljon1101/capstone_aquarium_sejong", icon: <Icons.github className="size-3" /> }],
       image: "/fishlinic.jpg",

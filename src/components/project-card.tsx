@@ -71,10 +71,11 @@ export function ProjectCard({
         </Markdown>
 
         {tags && tags.length > 0 && (
-          <div className="mt-auto flex flex-wrap gap-1.5 pt-2">
+          <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-2">
+            <span className="mr-1 text-xs font-semibold">개발환경 · Environment</span>
             {tags.map((tag) => (
               <Badge
-                className="px-1.5 py-0 text-[11px] font-normal"
+                className="px-1.5 py-0 text-xs font-normal"
                 variant="secondary"
                 key={tag}
               >

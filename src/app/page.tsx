@@ -28,7 +28,7 @@ const KO = {
   location: "서울, 대한민국",
   about: "소개",
   summary:
-    "화면, API, 데이터베이스, 테스트, 배포까지 서비스 전 과정을 맡아 실제 업무에 쓰이는 시스템을 만듭니다. 현재 생산공장 3곳을 운영하는 의류 제조 기업 Milana Premium의 ERP와 트렌드 예측 플랫폼을 개발하고 있습니다. 2027년 2월 세종대학교 경영학부·컴퓨터공학과(복수전공)를 졸업할 예정이며, 현재 D-10 비자로 졸업 후 정규직 근무에는 E-7 스폰서가 필요합니다.",
+    "안녕하세요. 지금은 우즈베키스탄 의류 제조사 Milana Premium의 ERP를 원격으로 개발하고 있습니다. 그 전에는 프리랜서로 일했고 서울에서 개발을 가르쳤습니다. 식당 주문 시스템과 할랄 식료품 온라인몰은 혼자 만들었습니다. 2027년 2월 세종대학교 경영학부·컴퓨터공학과를 졸업할 예정입니다. 현재 D-10 비자이고, 정규직으로 일하려면 E-7 스폰서가 필요합니다.",
   work: "경력",
   education: "학력",
   educationDegree: "경영학부 · 컴퓨터공학과 (복수전공), 2027년 2월 졸업 예정",
@@ -38,7 +38,7 @@ const KO = {
   projectsDesc:
     "회사 업무와 고객을 위해 만든 시스템, 그리고 팀 프로젝트입니다.",
   hackathons: "해커톤",
-  hackathonsTitle: "만드는 것을 좋아합니다",
+  hackathonsTitle: "참가한 해커톤",
   hackathonsDesc: (n: number) =>
     `서울에서 열린 해커톤 ${n}곳에 참가했습니다.`,
   languages: "언어",
@@ -127,8 +127,8 @@ export default function Page() {
               <BlurFade delay={BLUR_FADE_DELAY * 3}>
                 <p className="max-w-md text-[15px] leading-relaxed text-foreground/80">
                   {t(
-                    "I build systems people do their work on, from factory ERP to restaurant POS.",
-                    "공장 ERP부터 식당 POS까지, 실제 업무에 쓰이는 시스템을 만듭니다."
+                    "I work on the ERP for a clothing maker, and I've built a restaurant ordering system.",
+                    "의류 제조사의 ERP를 개발하고 있고, 식당 주문 시스템을 만들었습니다."
                   )}
                 </p>
               </BlurFade>
@@ -215,7 +215,7 @@ export default function Page() {
       <section id="about" className="space-y-4">
         <SectionHeading
           overline={t("About", KO.about)}
-          title={t("A little background", "소개")}
+          title={t("About me", "소개")}
           delay={BLUR_FADE_DELAY * 7}
         />
         <BlurFade delay={BLUR_FADE_DELAY * 8}>
@@ -363,7 +363,7 @@ export default function Page() {
       <section id="hackathons" className="space-y-8">
         <SectionHeading
           overline={t("Hackathons", KO.hackathons)}
-          title={t("I like building things", KO.hackathonsTitle)}
+          title={t("Hackathons I joined", KO.hackathonsTitle)}
           description={
             lang === "ko"
               ? KO.hackathonsDesc(DATA.hackathons.length)
