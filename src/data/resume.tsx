@@ -8,9 +8,9 @@ export const DATA = {
   location: "Seoul, South Korea",
   locationLink: "https://www.google.com/maps/place/seoul",
   description:
-    "Full-stack, backend and AI engineer in Seoul. I work on the ERP for a clothing maker, and I've built a restaurant ordering system.",
+    "Full-stack, backend and AI engineer in Seoul. I develop the ERP for a garment manufacturer with about 1,500 employees and three factories.",
   summary:
-    "Hi. I'm working remotely on the ERP for Milana Premium, a clothing maker in Uzbekistan. Before that I freelanced, and I taught development in Seoul. I built a restaurant ordering system and a halal grocery store site on my own. I graduate from Sejong University in February 2027 (Business Administration and Computer Engineering). I'm on a D-10 visa and will need E-7 sponsorship for a full-time job in Korea.",
+    "Full-stack engineer with 5.5 years of experience, teaching included. I develop the in-house ERP at Milana Premium, a garment manufacturer with about 1,500 employees, three factories and exports to 20+ countries. Before that I worked with Braintrust, Devex and NovaTech. I graduate from Sejong University in February 2027 (Business Administration and Computer Engineering). I'm on a D-10 visa and will need E-7 sponsorship for a full-time job in Korea.",
   avatarUrl: "/me.png",
   skills: ["TypeScript", "NestJS", "React", "Next.js", "Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "MongoDB", "Redis", "SQLite", "RabbitMQ", "Docker", "AWS", "GitHub Actions", "Cloudflare", "Linux", "Playwright", "Vitest", "LLM integration", "Tool-calling agents", "RAG", "Model evaluation", "PyTorch", "Claude Code"],
   skillGroups: [
@@ -71,7 +71,7 @@ export const DATA = {
       start: "Sep 2026",
       end: null,
       description:
-        "I own six ERP domains for an apparel maker with three plants: catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data, and refactored six domains with API and database contracts unchanged, checked by 712 regression cases. I also build data collection, analysis and recommendation services for MILANA Intelligence, a fashion forecasting platform.",
+        "Garment manufacturer and exporter: about 1,500 employees, three factories. I develop six areas of the in-house ERP (150+ tables, 700+ API endpoints): catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data and stopped duplicate goods receipts from changing stock twice. I also built the executive dashboard, a mobile app for directors, and services for a fashion trend pilot. 750+ commits merged since joining.",
     },
     {
       company: "Braintrust Network",
@@ -176,7 +176,7 @@ export const DATA = {
       dates: "Jan 2026 - Jul 2026",
       active: true,
       description:
-        "One online store shared by several halal grocery shops. Each shop manages its own products and prices. It was my first paid job.",
+        "One online store shared by several halal grocery shops. Each shop manages its own products and prices. Built and delivered for a paying client.",
       technologies: ["NestJS", "Next.js", "MongoDB", "PWA"],
       links: [],
       image: "/pasarhalal.jpg",

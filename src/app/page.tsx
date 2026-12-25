@@ -28,7 +28,7 @@ const KO = {
   location: "서울, 대한민국",
   about: "소개",
   summary:
-    "안녕하세요. 지금은 우즈베키스탄 의류 제조사 Milana Premium의 ERP를 원격으로 개발하고 있습니다. 그 전에는 프리랜서로 일했고 서울에서 개발을 가르쳤습니다. 식당 주문 시스템과 할랄 식료품 온라인몰은 혼자 만들었습니다. 2027년 2월 세종대학교 경영학부·컴퓨터공학과를 졸업할 예정입니다. 현재 D-10 비자이고, 정규직으로 일하려면 E-7 스폰서가 필요합니다.",
+    "총 경력 5년 6개월(교육 포함)의 풀스택 엔지니어입니다. 직원 약 1,500명, 공장 3곳에서 만든 옷을 20개국 이상에 수출하는 의류 기업 Milana Premium에서 사내 ERP를 개발하고 있습니다. 그 전에는 Braintrust, Devex, NovaTech에서 일했습니다. 2027년 2월 세종대학교 경영학부·컴퓨터공학과를 졸업할 예정입니다. 현재 D-10 비자이고, 정규직으로 일하려면 E-7 스폰서가 필요합니다.",
   work: "경력",
   education: "학력",
   educationDegree: "경영학부 · 컴퓨터공학과 (복수전공), 2027년 2월 졸업 예정",
@@ -127,8 +127,8 @@ export default function Page() {
               <BlurFade delay={BLUR_FADE_DELAY * 3}>
                 <p className="max-w-md text-[15px] leading-relaxed text-foreground/80">
                   {t(
-                    "I work on the ERP for a clothing maker, and I've built a restaurant ordering system.",
-                    "의류 제조사의 ERP를 개발하고 있고, 식당 주문 시스템을 만들었습니다."
+                    "I develop the ERP for a garment manufacturer with about 1,500 employees and three factories.",
+                    "직원 약 1,500명, 공장 3곳 규모 의류 기업의 ERP를 개발하고 있습니다."
                   )}
                 </p>
               </BlurFade>
@@ -225,42 +225,6 @@ export default function Page() {
         </BlurFade>
       </section>
 
-      {/* ── PROJECTS ── */}
-      <section id="projects" className="space-y-8">
-        <SectionHeading
-          overline={t("Projects", KO.projects)}
-          title={t("Selected work", KO.selectedWork)}
-          description={t(
-            "Systems built for work, for clients and with teams.",
-            KO.projectsDesc
-          )}
-          delay={BLUR_FADE_DELAY * 9}
-        />
-        <div className="flex flex-col gap-6">
-          {DATA.projects.map((project, id) => (
-            <BlurFade
-              key={project.title}
-              delay={BLUR_FADE_DELAY * 10 + id * 0.05}
-            >
-              <ProjectCard
-                href={project.href}
-                title={project.title}
-                description={
-                  lang === "ko"
-                    ? (KO_PROJECTS[project.title] ?? project.description)
-                    : project.description
-                }
-                dates={project.dates}
-                tags={project.technologies}
-                image={project.image}
-                video={project.video}
-                links={project.links}
-              />
-            </BlurFade>
-          ))}
-        </div>
-      </section>
-
       {/* ── WORK ── */}
       <section id="work" className="space-y-6">
         <SectionHeading
@@ -299,6 +263,42 @@ export default function Page() {
               </BlurFade>
             );
           })}
+        </div>
+      </section>
+
+      {/* ── PROJECTS ── */}
+      <section id="projects" className="space-y-8">
+        <SectionHeading
+          overline={t("Projects", KO.projects)}
+          title={t("Selected work", KO.selectedWork)}
+          description={t(
+            "Systems built for work, for clients and with teams.",
+            KO.projectsDesc
+          )}
+          delay={BLUR_FADE_DELAY * 9}
+        />
+        <div className="flex flex-col gap-6">
+          {DATA.projects.map((project, id) => (
+            <BlurFade
+              key={project.title}
+              delay={BLUR_FADE_DELAY * 10 + id * 0.05}
+            >
+              <ProjectCard
+                href={project.href}
+                title={project.title}
+                description={
+                  lang === "ko"
+                    ? (KO_PROJECTS[project.title] ?? project.description)
+                    : project.description
+                }
+                dates={project.dates}
+                tags={project.technologies}
+                image={project.image}
+                video={project.video}
+                links={project.links}
+              />
+            </BlurFade>
+          ))}
         </div>
       </section>
 
