@@ -71,7 +71,7 @@ export const DATA = {
       start: "Sep 2026",
       end: null,
       description:
-        "Garment manufacturer and exporter: about 1,500 employees, three factories. I develop six areas of the in-house ERP (150+ tables, 700+ API endpoints): catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data and stopped duplicate goods receipts from changing stock twice. I also built the executive dashboard, a mobile app for directors, and services for a fashion trend pilot. 750+ commits merged since joining.",
+        "Garment manufacturer and exporter: about 1,500 employees, three factories. Uzbekistan's president visited one of them, Eco Cotton, in September 2026. I develop six areas of the in-house ERP (150+ tables, 700+ API endpoints): catalogue, purchasing, sales, inventory, planning and costing, and finance. I cut stock-planning queries from 280 to 12 on test data and stopped duplicate goods receipts from changing stock twice. I also built the executive dashboard, own development of the directors' mobile app, and build the services behind a fashion trend pilot. 750+ commits merged since joining.",
     },
     {
       company: "Braintrust Network",
@@ -140,7 +140,7 @@ export const DATA = {
       dates: "Sep 2026 - Present",
       active: true,
       description:
-        "The in-house system for purchasing, stock, production and finance at three garment plants. I look after six areas of it. Stock planning used to run up to 280 database queries on test data. It runs 12 now.",
+        "The in-house system that follows an order from sales through cutting and sewing to dispatch at three factories. I develop six areas of it. Stock planning used to run up to 280 database queries on test data. It runs 12 now.",
       technologies: ["FastAPI", "SQLAlchemy", "PostgreSQL", "Next.js"],
       links: [],
       image: "/erp.jpg",
@@ -152,7 +152,7 @@ export const DATA = {
       dates: "Dec 2026 - Present",
       active: true,
       description:
-        "An internal pilot that collects fashion trend data and suggests what to make. A person has to approve each suggestion. I build the collection, analysis and recommendation services.",
+        "An internal pilot that collects fashion trend data and suggests what to make. A person has to approve each suggestion. I build the collection, analysis, forecasting and recommendation services, plus a design studio that turns a fabric photo or sketch into garment previews.",
       technologies: ["NestJS", "RabbitMQ", "PostgreSQL", "Angular", "Ollama"],
       links: [],
       image: "/milana.jpg",
